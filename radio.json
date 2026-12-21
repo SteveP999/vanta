@@ -2,12 +2,18 @@
   "artist": "Vanta",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "A Man Like Me",
+    "title": "Here Comes The Pain",
     "artist": "Vanta",
     "album": "Eclipse",
-    "cover": "images/covers/vanta-a-man-like-me-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
-    "videos": []
+    "cover": "images/covers/vanta-here-comes-the-pain-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
+    "videos": [
+      {
+        "youtube": "https://youtu.be/CZchSSpMYh4?si=OCazytQUJPyL5NbY",
+        "title": "Official Video",
+        "order": 1
+      }
+    ]
   },
   "tracks": [
     {
@@ -42,7 +48,7 @@
       "audioSrc": "https://www.dropbox.com/scl/fi/4228evr7l0qrs0kegwzty/Too-Loud-Mastered-MP3.mp3?rlkey=pw5icqqci9xf6cj36iqarmkdj&raw=1",
       "videos": [
         {
-          "youtube": "https://youtu.be/DbRSu4Kw1Ks",
+          "youtube": "https://www.youtube.com/watch?v=nQY5aimo9pU",
           "title": "Official Video",
           "order": 1
         }

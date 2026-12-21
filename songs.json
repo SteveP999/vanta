@@ -82,7 +82,7 @@
     "audioSrc": "https://www.dropbox.com/scl/fi/4228evr7l0qrs0kegwzty/Too-Loud-Mastered-MP3.mp3?rlkey=pw5icqqci9xf6cj36iqarmkdj&raw=1",
     "videos": [
       {
-        "youtube": "https://youtu.be/DbRSu4Kw1Ks",
+        "youtube": "https://www.youtube.com/watch?v=nQY5aimo9pU",
         "title": "Official Video",
         "order": 1
       }
@@ -119,22 +119,28 @@
     "streaming": {}
   },
   {
-    "id": "vanta-a-man-like-me",
+    "id": "vanta-here-comes-the-pain",
     "num": "06",
-    "title": "A Man Like Me",
+    "title": "Here Comes The Pain",
     "artist": "Vanta",
     "album": "Eclipse",
     "trackNumber": 6,
     "albumOrder": 6,
     "albumCover": "images/covers/vanta-eclipse-ALBUM-cover.png",
     "type": "single",
-    "isLatest": false,
-    "cover": "images/covers/vanta-a-man-like-me-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
-    "videos": [],
+    "isLatest": true,
+    "cover": "images/covers/vanta-here-comes-the-pain-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
+    "videos": [
+      {
+        "youtube": "https://youtu.be/CZchSSpMYh4?si=OCazytQUJPyL5NbY",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": false,
-    "includeOnHomepage": false,
+    "includeOnHomepage": true,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -144,24 +150,34 @@
     }
   },
   {
-    "id": "vanta-here-comes-the-pain",
-    "num": "06",
-    "title": "Here Comes The Pain",
+    "id": "vanta-a-man-like-me",
+    "num": "07",
+    "title": "A Man Like Me",
     "artist": "Vanta",
     "album": "Eclipse",
-    "trackNumber": 6,
-    "albumOrder": 6,
-    "albumCover": "",
+    "trackNumber": 7,
+    "albumOrder": 7,
+    "albumCover": "images/covers/vanta-eclipse-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
-    "cover": "images/covers/vanta-here-comes-the-pain-cover.png",
-    "audio": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
-    "audioSrc": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
-    "videos": [],
+    "isLatest": false,
+    "cover": "images/covers/vanta-a-man-like-me-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
+    "videos": [
+      {
+        "youtube": "https://youtu.be/_NZbilscgeI?si=0BfUfg82tPdmWdxm",
+        "title": "Official Video",
+        "order": 1
+      }
+    ],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   }
 ]

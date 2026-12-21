@@ -1,11 +1,17 @@
 {
-  "title": "A Man Like Me",
+  "title": "Here Comes The Pain",
   "artist": "Vanta",
   "album": "Eclipse",
   "type": "Latest Single",
-  "cover": "images/covers/vanta-a-man-like-me-cover.png",
-  "image": "images/covers/vanta-a-man-like-me-cover.png",
-  "audio": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
-  "audioSrc": "https://www.dropbox.com/scl/fi/iot6ekeh9ecew7cg4hcoh/vanta-man-like-me-MP3-mastered.mp3?rlkey=9n4huk2tznu0wuuke5hcvhbuz&raw=1",
-  "videos": []
+  "cover": "images/covers/vanta-here-comes-the-pain-cover.png",
+  "image": "images/covers/vanta-here-comes-the-pain-cover.png",
+  "audio": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
+  "audioSrc": "https://www.dropbox.com/scl/fi/e13ruwsv4ezof9xuq6bfx/vanta-here-comes-the-MP3-mastered.mp3?rlkey=i7pegsdmjcmlo35rwjimn7d9o&raw=1",
+  "videos": [
+    {
+      "youtube": "https://youtu.be/CZchSSpMYh4?si=OCazytQUJPyL5NbY",
+      "title": "Official Video",
+      "order": 1
+    }
+  ]
 }
